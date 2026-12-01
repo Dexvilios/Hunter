@@ -1,1 +1,1 @@
-
+https://raw.githubusercontent.com/ishalumi/proxy-node-collector/refs/heads/main/output/easy_proxy_chatgpt.txt
