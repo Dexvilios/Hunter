@@ -1,3 +1,4 @@
 https://raw.githubusercontent.com/ishalumi/proxy-node-collector/refs/heads/main/output/easy_proxy_chatgpt.txt
 https://raw.githubusercontent.com/Choiyuk/ampn-sub/refs/heads/main/list.yml
 https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/site_access/aistudio_iran_verified.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/tested/gemini_passed.txt
